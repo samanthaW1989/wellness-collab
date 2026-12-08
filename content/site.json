@@ -1,21 +1,21 @@
 {
   "site_name": "Wellness Collab",
-  "tagline": "Simple habits for a healthier life",
+  "tagline": "Wellness through connection, knowledge, and action. ",
   "profile_photo": "uploads/profile.jpg",
   "welcome_title": "Welcome",
   "welcome_text": "Wellness Collab is a community for women building healthier routines at home: better meals, regular movement and habits that fit a busy life.",
   "facebook_group_link": "https://www.facebook.com/share/g/1AFYxwb9YL/?mibextid=wwXIfr",
   "focus_areas": [
     {
-      "title": "Movement",
+      "title": "Authenticity",
       "text": "Simple, regular activity that fits into any day."
     },
     {
-      "title": "Nutrition",
+      "title": "Resilience",
       "text": "Wholesome recipes made with everyday ingredients."
     },
     {
-      "title": "Rest",
+      "title": "Community",
       "text": "Better sleep, less stress and time to recharge."
     }
   ],
