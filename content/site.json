@@ -59,7 +59,7 @@
   "resources": [
     {
       "name": "MyPlate",
-      "link": "https://www.myplate.gov/",
+      "link": "https://myplate.food",
       "description": "Simple, practical guidance for healthy meals, from the USDA."
     },
     {
@@ -71,11 +71,6 @@
       "name": "Sleep Foundation",
       "link": "https://www.sleepfoundation.org/",
       "description": "Easy-to-read articles on getting better rest."
-    },
-    {
-      "name": "CDC",
-      "link": "https://www.cdc.gov/",
-      "description": "Official U.S. health information, including physical activity guidelines."
     }
   ]
 }
