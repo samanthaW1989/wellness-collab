@@ -1,0 +1,81 @@
+{
+  "site_name": "Wellness Collab",
+  "tagline": "Simple habits for a healthier life",
+  "profile_photo": "uploads/profile.jpg",
+  "welcome_title": "Welcome",
+  "welcome_text": "Wellness Collab is a community for women building healthier routines at home: better meals, regular movement and habits that fit a busy life.",
+  "facebook_group_link": "https://www.facebook.com/share/g/1AFYxwb9YL/?mibextid=wwXIfr",
+  "focus_areas": [
+    {
+      "title": "Movement",
+      "text": "Simple, regular activity that fits into any day."
+    },
+    {
+      "title": "Nutrition",
+      "text": "Wholesome recipes made with everyday ingredients."
+    },
+    {
+      "title": "Rest",
+      "text": "Better sleep, less stress and time to recharge."
+    }
+  ],
+  "challenge_banner": {
+    "label": "The 30-day challenge",
+    "title": "One small habit, every day",
+    "text": "This month: a glass of water before your morning coffee. Check in with the group and keep each other going.",
+    "button_text": "Join the challenge"
+  },
+  "about_text": "<p>Wellness Collab began as a small group of women checking in on one another's health goals. It has grown into a community focused on practical, sustainable wellness: cooking at home, moving regularly and building habits that last.</p><h2>Our approach</h2><ul><li>Small, consistent changes over dramatic overhauls.</li><li>Care for every body, at any starting point.</li><li>Wholesome food made with everyday ingredients.</li><li>Rest and stress management alongside exercise.</li></ul>",
+  "author_line": "Practical wellness for women and families.",
+  "stay_connected": {
+    "title": "Stay connected",
+    "text": "Join the Facebook group for new posts, recipes and the monthly challenge.",
+    "button_text": "Join the group"
+  },
+  "blog_intro": "Articles on movement, rest, nutrition and building lasting habits.",
+  "recipes_intro": "Straightforward recipes made with everyday ingredients.",
+  "challenges_intro": "Each month we focus on one simple habit for 30 days. You can join at any time.",
+  "challenges": [
+    {
+      "status": "Current",
+      "month": "December",
+      "title": "Drink a glass of water before coffee",
+      "text": "A simple morning habit to carry through the holiday season."
+    },
+    {
+      "status": "Completed",
+      "month": "November",
+      "title": "Walk for ten minutes every day",
+      "text": "A short daily walk to build consistency and get some time outdoors."
+    },
+    {
+      "status": "Completed",
+      "month": "October",
+      "title": "Take ten quiet minutes each day",
+      "text": "Time set aside for reading, stretching or simply resting."
+    }
+  ],
+  "resources_intro": "Reliable sources for further reading. For advice about your own health, please speak with your doctor.",
+  "resources": [
+    {
+      "name": "MyPlate",
+      "link": "https://www.myplate.gov/",
+      "description": "Simple, practical guidance for healthy meals, from the USDA."
+    },
+    {
+      "name": "American Heart Association: Healthy Living",
+      "link": "https://www.heart.org/en/healthy-living",
+      "description": "Tips on movement, eating well and managing stress."
+    },
+    {
+      "name": "Sleep Foundation",
+      "link": "https://www.sleepfoundation.org/",
+      "description": "Easy-to-read articles on getting better rest."
+    },
+    {
+      "name": "CDC",
+      "link": "https://www.cdc.gov/",
+      "description": "Official U.S. health information, including physical activity guidelines."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+# Pages CMS setup for Wellness Collab.
+# This file tells the editor (app.pagescms.org) which parts of the site can be changed.
+# Visitors to the website never see this file.
+
+media:
+  input: uploads
+  output: uploads
+
+content:
+  - name: posts
+    label: Blog posts & recipes
+    type: file
+    path: content/posts.json
+    format: json
+    fields:
+      - name: posts
+        label: Posts (newest first is fine, the site sorts by date)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: date
+            label: Date
+            type: date
+            required: true
+            options:
+              format: yyyy-MM-dd
+          - name: category
+            label: Category (choose Recipes to show it on the Recipes page)
+            type: select
+            required: true
+            options:
+              values: [Movement, Nutrition, Mind, Habits, Recipes]
+          - name: photo
+            label: Photo (optional)
+            type: image
+          - name: summary
+            label: Short summary (one or two sentences shown on the home page)
+            type: text
+          - name: body
+            label: Post
+            type: rich-text
+            options:
+              format: html
+
+  - name: settings
+    label: Home page, About & site text
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: site_name
+        label: Site name
+        type: string
+      - name: tagline
+        label: Tagline (under the site name)
+        type: string
+      - name: profile_photo
+        label: Profile photo
+        type: image
+      - name: welcome_title
+        label: Welcome heading
+        type: string
+      - name: welcome_text
+        label: Welcome text
+        type: text
+      - name: facebook_group_link
+        label: Facebook group link
+        type: string
+      - name: focus_areas
+        label: Focus areas (the three under the welcome)
+        type: object
+        list:
+          max: 3
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: challenge_banner
+        label: Challenge banner on the home page
+        type: object
+        fields:
+          - name: label
+            label: Small label
+            type: string
+          - name: title
+            label: Heading
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button_text
+            label: Button text
+            type: string
+      - name: about_text
+        label: About page
+        type: rich-text
+        options:
+          format: html
+      - name: author_line
+        label: Short line under the author photo on posts
+        type: string
+      - name: stay_connected
+        label: Stay connected box (bottom of home page)
+        type: object
+        fields:
+          - name: title
+            label: Heading
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button_text
+            label: Button text
+            type: string
+      - name: blog_intro
+        label: Blog page intro
+        type: text
+      - name: recipes_intro
+        label: Recipes page intro
+        type: text
+      - name: challenges_intro
+        label: Challenges page intro
+        type: text
+      - name: challenges
+        label: Challenges
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{month}: {title}"
+        fields:
+          - name: status
+            label: Status
+            type: select
+            options:
+              values: [Current, Upcoming, Completed]
+          - name: month
+            label: Month
+            type: string
+          - name: title
+            label: Challenge
+            type: string
+          - name: text
+            label: Description
+            type: text
+      - name: resources_intro
+        label: Resources page intro
+        type: text
+      - name: resources
+        label: Resources
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: link
+            label: Link (starting with https://)
+            type: string
+          - name: description
+            label: Description
+            type: text
