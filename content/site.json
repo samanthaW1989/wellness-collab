@@ -71,6 +71,11 @@
       "name": "Sleep Foundation",
       "link": "https://www.sleepfoundation.org/",
       "description": "Easy-to-read articles on getting better rest."
+    },
+    {
+      "name": "Protein Calculator",
+      "link": "https://www.calculator.net/protein-calculator.html",
+      "description": "Find your protein goal. "
     }
   ]
 }
